@@ -1,14 +1,10 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 24,
-  "apk": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/watching-v1.2.0/LATCHI-WATCHING-v1.2.0.apk",
+  "versionName": "1.2.1",
+  "versionCode": 25,
+  "apk": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-play-android-v1.2.1/LATCHI-PLAY-1.2.1.apk",
   "force": true,
   "changelog": [
-    "أيقونة تطبيق جديدة احترافية",
-    "واجهة المصادر بتصميم احترافي: اسم التطبيق ذهبي من الفوق + قائمة جانبية",
-    "زر الترجمة 🌐 صار في القائمة الجانبية",
-    "بانر قصة عشق الجديد + بانرات Arabic Toons و Movie Box",
-    "زر الرجوع من أي مصدر يرجعك لشاشة المصادر",
-    "حماية الخروج: ضغطتين + لافتة تأكيد احترافية (البقاء/خروج)"
+    "اسم موحّد: LATCHI PLAY (نفس نسخة الحاسوب)",
+    "المصادر الستة نفسها: Topcinema, Krmzy, Eshek, TukTuk, ArabicToons, MovieBox"
   ]
 }
