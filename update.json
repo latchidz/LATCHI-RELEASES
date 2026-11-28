@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T21:00:00Z",
+  "updated_at": "2026-11-28T22:12:14Z",
   "note": "قناة تحديث مركزية — كل تطبيق يقرأ قناته فقط (app key). لا يقرأ تطبيق قناتين.",
   "apps": {
     "latchi-tv-android": {
@@ -11,9 +11,9 @@
       "notes_ar": "LATCHI TV 1.5.2 — السبلاش بين صورتين (نيون + إسلامية)."
     },
     "latchi-tv-desktop": {
-      "version_name": "1.2.1",
-      "exe_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-iptv-desktop-v1.2.1/LATCHI-IPTV-SETUP-1.2.1.exe",
-      "notes_ar": "LATCHI TV Desktop 1.2.1 — واجهة رئيسية احترافية."
+      "version_name": "1.2.2",
+      "exe_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-iptv-desktop-v1.2.2/LATCHI.IPTV.Setup.1.2.2.exe",
+      "notes_ar": "LATCHI TV Desktop 1.2.2 — مصلحات + تحديث تلقائي داخل التطبيق."
     },
     "latchi-play-android": {
       "version_name": "1.2.0",
