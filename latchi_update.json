@@ -1,10 +1,11 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 25,
-  "apk": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-play-android-v1.2.1/LATCHI-PLAY-1.2.1.apk",
+  "versionName": "1.2.2",
+  "versionCode": 26,
+  "apk": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-play-android-v1.2.2/LATCHI-PLAY-1.2.2.apk",
   "force": true,
   "changelog": [
-    "اسم موحّد: LATCHI PLAY (نفس نسخة الحاسوب)",
-    "المصادر الستة نفسها: Topcinema, Krmzy, Eshek, TukTuk, ArabicToons, MovieBox"
+    "قصة عشق 1 (3isk) حُذفت — الباقية قصة عشق 2 فقط (السيرفر الشغال)",
+    "اسم موحّد: LATCHI PLAY في كل الواجهة (ما تبقاش كلمة WATCHING)",
+    "نفس المصادر الستة: Topcinema, Krmzy, قصة عشق, TukTuk, ArabicToons, MovieBox"
   ]
 }
