@@ -1,10 +1,10 @@
 {
   "update_available": true,
-  "versionCode": 2026120401,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/v2026120401/latchi-iptv-2026120401.apk",
+  "versionCode": 2026120402,
+  "versionName": "1.5.4",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/v2026120402/latchi-iptv-2026120402.apk",
   "forceUpdate": true,
   "notes": {
-    "ar": "LATCHI TV 1.5.3 — بطاقة تفاصيل السيرفر بتصميم زجاجي احترافي (اسم المستخدم، الحالة، تاريخ الانتهاء، المتصلون الآن، الأجهزة المسموحة) + اسم المستخدم يظهر في الأعلى."
+    "ar": "LATCHI TV 1.5.4 — شاشة تفاصيل الحساب الجديدة: بطاقة بيضاء احترافية بنص واضح (اسم المستخدم، الحالة، تاريخ نهاية الصلاحية، الأجهزة المتصلة حالياً، الأجهزة المسموحة)."
   }
 }
