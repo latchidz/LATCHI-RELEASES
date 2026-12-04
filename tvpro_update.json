@@ -1,10 +1,10 @@
 {
   "update_available": true,
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-pro-dz-android-v1.0.2/LATCHI-TV-PRO-DZ-1.0.2-arm64-v8a.apk",
+  "versionCode": 2026120401,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-pro-dz-android-v2.0.0/LATCHI-TV-PRO-DZ-2.0.0.apk",
   "forceUpdate": true,
   "notes": {
-    "ar": "LATCHI TV PRO DZ 1.0.2 — أزرار أصغر وأكثر احترافية + نظام تحديث إجباري."
+    "ar": "LATCHI TV PRO DZ 2.0.0 — إعادة بناء كاملة من الأصل (نفس المنطق بالكامل) + واجهة تلفاز أفقية للهاتف: بعد الحساب يفتح مباشرة على البث المباشر (الفئات + القنوات + المشغل المصغر) + إيماءات المشغل (أعلى/أسفل: القناة التالية/السابقة | يمين/يسار: الصوت)."
   }
 }
