@@ -1,0 +1,106 @@
+{
+  "tag": "linux-desktop-v0.1.0-alpha1",
+  "bundle": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps.zip",
+  "applications": [
+    {
+      "app": "LATCHI WATCHING",
+      "deb": "latchi-watching-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-WATCHING-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "مواقع المصادر داخل WebKitGTK، لا محرك إضافات .cs3. عناوين المواقع قابلة للتعديل.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-watching-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-WATCHING-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "a866daa6e54c91af9e01371b6d55cf3de33e348203bca2c50868e73d26c225bd",
+      "bytes": 213252
+    },
+    {
+      "app": "LATCHI PLAY",
+      "deb": "latchi-play-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-PLAY-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "كتالوغ TMDB يحتاج مفتاحك، وقالب مشغّل مصدر مسموح للتشغيل من الكتالوغ؛ ملفات محلية دون مفتاح. ليست نسخة JVM/.cs3 أو CDP.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-play-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-PLAY-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "41c8afda03830ecb6f14553533aefaff853c2c4d7527e9c6316f26c3a9f92965",
+      "bytes": 42980
+    },
+    {
+      "app": "LATCHI IPTV",
+      "deb": "latchi-iptv-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-IPTV-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "M3U/Xtream وحلقات ومفضلة ومشغل mpv؛ كود التفعيل حسب سكريبت التحقق. لا اشتراك مضمّن.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-iptv-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-IPTV-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "4e9d2db5c4893a1568022d7370d69127fa3af0f928a45a77efaea995705d5539",
+      "bytes": 42944
+    },
+    {
+      "app": "LATCHI TV DESKTOP",
+      "deb": "latchi-tv-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-TV-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "تطبيق مستقل بملف إعدادات منفصل؛ ريموت تحكم أساسي اختياري LAN مع PIN، وليس إدارة حسابات الريموت الكاملة.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-tv-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-TV-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "45b8de6ed1661f6d85dc39b947571acbb09ea2e647d3c2ed970b3b969fb9160f",
+      "bytes": 42948
+    },
+    {
+      "app": "LATCHI HUB PRO",
+      "deb": "latchi-hub-pro-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-HUB-PRO-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "مدير تخزين GitHub بتوكنك للجلسة، رفع/تنزيل حتى20MBللملف؛ لا توكن مطور مضمّن.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-hub-pro-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-HUB-PRO-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "137140fde2e44fc10552200f032dc859edd2162fd2890a70b64419efd68bc480",
+      "bytes": 42864
+    },
+    {
+      "app": "LATCHI BROWSER",
+      "deb": "latchi-browser-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-BROWSER-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "تصفح WebKitGTK بجلسة مؤقتة ومفضلة وتنزيل يدوي؛ ليس Chromium ولا يشمل Widevine.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-browser-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-BROWSER-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "43b3da0bfed1fd4b91c0de62a16589f615d01e1062423fdbcef909b4f6a05482",
+      "bytes": 42868
+    },
+    {
+      "app": "LATCHI UNINSTALLER",
+      "deb": "latchi-uninstaller-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-UNINSTALLER-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "تطبيقات APT فقط؛ مراجعة الإزالة في الطرفية مع sudo، لا حذف صامت ولا Flatpak/Snap.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-uninstaller-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-UNINSTALLER-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "77354e77bbd176efc37556ea4874a9088c825aafa845050fd8f883a717f237f6",
+      "bytes": 42844
+    },
+    {
+      "app": "LATCHI ANDROID TOOLS",
+      "deb": "latchi-android-tools-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-ANDROID-TOOLS-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "قراءة حالة Linux وADB وتثبيت APK على هاتف مصرح به. ليس تشغيل Android أو WSA على Linux.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-android-tools-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-ANDROID-TOOLS-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "8ef214b5e9ff45cf1d16655968d59c792c97368f155c351e890337a516b52d86",
+      "bytes": 42868
+    },
+    {
+      "app": "LATCHI DASHBOARD",
+      "deb": "latchi-dashboard-linux_0.1.0-alpha1_amd64.deb",
+      "source": "LATCHI-DASHBOARD-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "description": "إدارة مستخدمين أساسية بإدخال سكريبتك وسره؛ لا نشر APK أو تعديل كود الخادم أو حذف جماعي.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "sha256": "e1d10467b14fc7299fd082faebb81c6db2e4c2857f0a2df2a256a18403e58419",
+      "bytes": 42808
+    },
+    {
+      "app": "LATCHI MIRROR",
+      "deb": "latchi-mirror-linux_0.1.0.alpha1_amd64.deb",
+      "source": "LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz",
+      "description": "النسخة الموحّدة USB/Wi-Fi alpha1 السابقة؛ محرك رسمي (~18MB) يُجهّز مرة واحدة، وتبديل النقل قد يقطع الصورة.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-mirror-linux_0.1.0.alpha1_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz",
+      "sha256": "0fc196909f9a3b3dcb8294f4ec343a1004d66d10681ce6c16bd762b73865bc7f",
+      "bytes": 287520
+    }
+  ]
+}

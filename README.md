@@ -1,3 +1,9 @@
+## Linux Mint / Ubuntu — LATCHI Desktop
+
+**[تحميل جميع تطبيقات Linux مباشرة](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps.zip)** · [دليل Linux والتنزيلات الفردية](linux/README.md)
+
+---
+
 # LATCHI-RELEASES — القناة العامة للتحديثات
 
 المستودع العام الوحيد: منه تتلقى تطبيقات LATCHI تحديثاتها **بدون أي توكن** (لا يمكن أن ينقطع أبداً).
