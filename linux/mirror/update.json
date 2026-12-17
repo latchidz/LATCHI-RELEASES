@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "package": "latchi-mirror-linux",
+  "architecture": "amd64",
+  "version": "0.1.0~alpha3",
+  "display_version": "0.1.0-alpha3",
+  "tag": "latchi-mirror-linux-v0.1.0-alpha3",
+  "filename": "latchi-mirror-linux_0.1.0-alpha3_amd64.deb",
+  "url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha3/latchi-mirror-linux_0.1.0-alpha3_amd64.deb",
+  "sha256": "d5cc3f00ecabf6d5fa83cc6af0a69cf820badd5955045a254486caf63dce38be",
+  "bytes": 619296,
+  "notes": "ملء شاشة محفوظ، ملاءمة تلقائية للأفقي/العمودي، لوحة ترس فعلية فوق الفيديو، بطاريتان وأيقونات متحركة، وإعدادات وتحديث رسومي اختياري. المحرك والخادم بلا تغيير. اختبارات داخل بيئة معزولة؛ قبول الهاتف وتفويض Mint الحقيقي ما زالا مطلوبين."
+}
