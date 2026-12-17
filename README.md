@@ -1,3 +1,11 @@
+## Linux — الحزمة الأحدث R2
+
+**[تنزيل جميع تطبيقات Linux مباشرة — R2](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps-r2.zip)** · [الدليل والتنزيلات الفردية](linux/README.md)
+
+لوحة الإدارة alpha2: حماية إضافية لحقل عنوان الخادم. جميع أصول الإصدار الأول محفوظة.
+
+---
+
 ## Linux Mint / Ubuntu — LATCHI Desktop
 
 **[تحميل جميع تطبيقات Linux مباشرة](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps.zip)** · [دليل Linux والتنزيلات الفردية](linux/README.md)

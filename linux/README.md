@@ -2,11 +2,15 @@
 
 **نسخ أولية alpha1 لـLinux x86_64 — ليست EXE أو APK، وليست شهادة توافق كاملة لكل وظائف Windows.**
 
+## تحديث R2
+
+تتضمن الحزمة لوحة الإدارة **alpha2** بحماية إضافية: لا يقبل حقل خادم الإدارة رابطًا بمعاملات query أو fragment، منعًا لإعادة استعمال action/secret من رابط منسوخ. أدخل رابط HTTPS الخام، ثم السر في حقله المنفصل. نجحت64اختبارًا لهذه النسخة؛ بقية التطبيقات بإصداراتها الموضحة في الحزم. جميع أصولalpha1السابقة محفوظة.
+
 ## رابط واحد للجميع
 
-**[تنزيل حزمة كل التطبيقات مباشرة](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps.zip)**
+**[تنزيل حزمة كل التطبيقات مباشرة](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps-r2.zip)**
 
-[صفحة الإصدار العامة](https://github.com/latchidz/LATCHI-RELEASES/releases/tag/linux-desktop-v0.1.0-alpha1) · [فهرس بصري قابل للتنزيل](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Downloads.html)
+[صفحة الإصدار العامة](https://github.com/latchidz/LATCHI-RELEASES/releases/tag/linux-desktop-v0.1.0-alpha1) · [فهرس بصري قابل للتنزيل](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Downloads-r2.html)
 
 التنزيل عام ولا يحتاج حساب GitHub. الحزمة تضم10مثبّتاتDEB مستقلة ومصدرها المراجع، ولا تتضمن حسابات المطوّر أو مفاتيح التوقيع أو مذكراته. بعض التطبيقات تحتاج إدخال حساب/خادم تملكه عند التشغيل. إتاحة التنزيل لا تجعل مستودعات Windows الخاصة أو تاريخها عامة؛ لم نغيّر خصوصيتها.
 
@@ -38,7 +42,7 @@ sudo apt install ./installers/*.deb
 | LATCHI BROWSER | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-browser-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-BROWSER-LINUX-v0.1.0-alpha1-source.tar.xz) | تصفح WebKitGTK بجلسة مؤقتة ومفضلة وتنزيل يدوي؛ ليس Chromium ولا يشمل Widevine. |
 | LATCHI UNINSTALLER | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-uninstaller-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-UNINSTALLER-LINUX-v0.1.0-alpha1-source.tar.xz) | تطبيقات APT فقط؛ مراجعة الإزالة في الطرفية مع sudo، لا حذف صامت ولا Flatpak/Snap. |
 | LATCHI ANDROID TOOLS | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-android-tools-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-ANDROID-TOOLS-LINUX-v0.1.0-alpha1-source.tar.xz) | قراءة حالة Linux وADB وتثبيت APK على هاتف مصرح به. ليس تشغيل Android أو WSA على Linux. |
-| LATCHI DASHBOARD | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha1-source.tar.xz) | إدارة مستخدمين أساسية بإدخال سكريبتك وسره؛ لا نشر APK أو تعديل كود الخادم أو حذف جماعي. |
+| LATCHI DASHBOARD | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha2_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha2-source.tar.xz) | إدارة مستخدمين أساسية بإدخال سكريبتك وسره؛ لا نشر APK أو تعديل كود الخادم أو حذف جماعي. |
 | LATCHI MIRROR | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-mirror-linux_0.1.0.alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz) | النسخة الموحّدة USB/Wi-Fi alpha1 السابقة؛ محرك رسمي (~18MB) يُجهّز مرة واحدة، وتبديل النقل قد يقطع الصورة. |
 
 ## لجهاز4GB وIntelHD
@@ -61,4 +65,4 @@ sudo apt install ./installers/*.deb
 
 **63اختبار وحدة/مكوّن مشترك ناجح**، وتشغيل المشغّل الفعلي لكل واحدة من الحزم التسع الجديدة بعد استخراجDEB، ومطابقة جميع ملفات المصدر مع الحزم. mpvفكّ وعرض فيديوH.264مولدًا للاختبار داخلX11معاختبارإيقاف/بحث، وWebKitGTKشغّلVP8محليًا مولدًا للاختبار. اختباراتAPIاستعملتfixtures، لاحساباتكالحقيقية.
 
-Mirrorله تقريره السابق:57اختبارPythonو120014تأكيدًا اصطناعيًا لسياسة البتريت وبناء خادمAndroid. **لم يُختبر هاتف حقيقي أو GPU/صوت فعلي أو تثبيت Mint عندك أو انتقالUSB/Wi-Fiأوأيخادمإدارةحي.** نجاح الاختبار لا يعني أن كل موقع/اشتراك أو ترميز سيعمل. راجع `LINUX-VERIFICATION.json` ودليل كل مصدر.
+Mirrorله تقريره السابق:57اختبارPythonو120014تأكيدًا اصطناعيًا لسياسة البتريت وبناء خادمAndroid. **لم يُختبر هاتف حقيقي أو GPU/صوت فعلي أو تثبيت Mint عندك أو انتقالUSB/Wi-Fiأوأيخادمإدارةحي.** نجاح الاختبار لا يعني أن كل موقع/اشتراك أو ترميز سيعمل. راجع `LINUX-VERIFICATION-r2.json` ودليل كل مصدر.

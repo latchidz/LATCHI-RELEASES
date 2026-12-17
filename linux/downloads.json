@@ -1,6 +1,6 @@
 {
   "tag": "linux-desktop-v0.1.0-alpha1",
-  "bundle": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps.zip",
+  "bundle": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps-r2.zip",
   "applications": [
     {
       "app": "LATCHI WATCHING",
@@ -84,13 +84,13 @@
     },
     {
       "app": "LATCHI DASHBOARD",
-      "deb": "latchi-dashboard-linux_0.1.0-alpha1_amd64.deb",
-      "source": "LATCHI-DASHBOARD-LINUX-v0.1.0-alpha1-source.tar.xz",
+      "deb": "latchi-dashboard-linux_0.1.0-alpha2_amd64.deb",
+      "source": "LATCHI-DASHBOARD-LINUX-v0.1.0-alpha2-source.tar.xz",
       "description": "إدارة مستخدمين أساسية بإدخال سكريبتك وسره؛ لا نشر APK أو تعديل كود الخادم أو حذف جماعي.",
-      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha1_amd64.deb",
-      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha1-source.tar.xz",
-      "sha256": "e1d10467b14fc7299fd082faebb81c6db2e4c2857f0a2df2a256a18403e58419",
-      "bytes": 42808
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha2_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha2-source.tar.xz",
+      "sha256": "91f4e392037f77d8a222540436f5a9e30a692fd64bfef5b7afc8b29cccce7e51",
+      "bytes": 43112
     },
     {
       "app": "LATCHI MIRROR",
