@@ -1,6 +1,6 @@
 ## Mirror Linux — alpha2
 
-**[تنزيل عام مباشر لـMirror Linux المحدّث](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2_amd64.deb)** · [الجديد وطريقة التحديث](linux/mirror/README.md)
+**[تنزيل عام مباشر لـMirror Linux المحدّث](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2+doc1_amd64.deb)** · [الجديد وطريقة التحديث](linux/mirror/README.md)
 
 الكابل أولًا، أداة ملء شاشة عائمة، قوائم مقروءة، بطاريات ومنع سكون مؤقت؛ المحرك والخادم كما هما.
 
