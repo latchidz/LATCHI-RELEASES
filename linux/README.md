@@ -1,3 +1,11 @@
+## تحديث Mirror Linux — alpha2
+
+**[تنزيل Mirror alpha2 مباشرة](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2_amd64.deb)** · [تعليمات التحديث والحدود](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/DOWNLOAD-INSTALL-AR.md)
+
+الحزمة الشاملة R2 أدناه ما زالت تحتوي Mirror alpha1؛ حدّث Mirror منفردًا من الرابط أعلاه. بقية التطبيقات لم تتغير. المحرك والخادم لم يتغيرا، ولا APK جديد ولا توليد إطارات.
+
+---
+
 # LATCHI Linux Desktop — عشرة تطبيقات مستقلة في مكان واحد
 
 **نسخ أولية alpha1 لـLinux x86_64 — ليست EXE أو APK، وليست شهادة توافق كاملة لكل وظائف Windows.**
@@ -43,7 +51,7 @@ sudo apt install ./installers/*.deb
 | LATCHI UNINSTALLER | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-uninstaller-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-UNINSTALLER-LINUX-v0.1.0-alpha1-source.tar.xz) | تطبيقات APT فقط؛ مراجعة الإزالة في الطرفية مع sudo، لا حذف صامت ولا Flatpak/Snap. |
 | LATCHI ANDROID TOOLS | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-android-tools-linux_0.1.0-alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-ANDROID-TOOLS-LINUX-v0.1.0-alpha1-source.tar.xz) | قراءة حالة Linux وADB وتثبيت APK على هاتف مصرح به. ليس تشغيل Android أو WSA على Linux. |
 | LATCHI DASHBOARD | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-dashboard-linux_0.1.0-alpha2_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-DASHBOARD-LINUX-v0.1.0-alpha2-source.tar.xz) | إدارة مستخدمين أساسية بإدخال سكريبتك وسره؛ لا نشر APK أو تعديل كود الخادم أو حذف جماعي. |
-| LATCHI MIRROR | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-mirror-linux_0.1.0.alpha1_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz) | النسخة الموحّدة USB/Wi-Fi alpha1 السابقة؛ محرك رسمي (~18MB) يُجهّز مرة واحدة، وتبديل النقل قد يقطع الصورة. |
+| LATCHI MIRROR | [DEB](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2_amd64.deb) | [المصدر المطابق](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/LATCHI-Mirror-Linux-v0.1.0-alpha2-source-portable.tar.xz) | النسخة الموحّدة USB/Wi-Fi alpha1 السابقة؛ محرك رسمي (~18MB) يُجهّز مرة واحدة، وتبديل النقل قد يقطع الصورة. |
 
 ## لجهاز4GB وIntelHD
 

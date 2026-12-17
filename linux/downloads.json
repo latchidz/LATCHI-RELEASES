@@ -94,13 +94,16 @@
     },
     {
       "app": "LATCHI MIRROR",
-      "deb": "latchi-mirror-linux_0.1.0.alpha1_amd64.deb",
-      "source": "LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz",
-      "description": "النسخة الموحّدة USB/Wi-Fi alpha1 السابقة؛ محرك رسمي (~18MB) يُجهّز مرة واحدة، وتبديل النقل قد يقطع الصورة.",
-      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-mirror-linux_0.1.0.alpha1_amd64.deb",
-      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Mirror-Linux-v0.1.0-alpha1-source-portable.tar.xz",
-      "sha256": "0fc196909f9a3b3dcb8294f4ec343a1004d66d10681ce6c16bd762b73865bc7f",
-      "bytes": 287520
+      "deb": "latchi-mirror-linux_0.1.0-alpha2_amd64.deb",
+      "source": "LATCHI-Mirror-Linux-v0.1.0-alpha2-source-portable.tar.xz",
+      "description": "alpha2: الكابل أولًا بعد فحصه، أداة ملء شاشة وجودة عائمة، قوائم واضحة وبطاريات ومنع سكون مؤقت؛ نفس المحرك، بلا توليد إطارات.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2_amd64.deb",
+      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/LATCHI-Mirror-Linux-v0.1.0-alpha2-source-portable.tar.xz",
+      "sha256": "08910d4c2cdd252e067d3b1e69e985a8a186a7a0307f3598ae0ae039ba7cab49",
+      "bytes": 302724,
+      "version": "0.1.0-alpha2",
+      "release_tag": "latchi-mirror-linux-v0.1.0-alpha2"
     }
-  ]
+  ],
+  "bundle_note": "R2 bundle retains Mirror alpha1; the standalone LATCHI MIRROR entry is the newer alpha2 update."
 }

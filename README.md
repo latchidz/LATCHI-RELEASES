@@ -1,3 +1,11 @@
+## Mirror Linux — alpha2
+
+**[تنزيل عام مباشر لـMirror Linux المحدّث](https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-mirror-linux-v0.1.0-alpha2/latchi-mirror-linux_0.1.0-alpha2_amd64.deb)** · [الجديد وطريقة التحديث](linux/mirror/README.md)
+
+الكابل أولًا، أداة ملء شاشة عائمة، قوائم مقروءة، بطاريات ومنع سكون مؤقت؛ المحرك والخادم كما هما.
+
+---
+
 ## Linux — الحزمة الأحدث R2
 
 **[تنزيل جميع تطبيقات Linux مباشرة — R2](https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-Linux-Desktop-v0.1.0-alpha1-All-Apps-r2.zip)** · [الدليل والتنزيلات الفردية](linux/README.md)
