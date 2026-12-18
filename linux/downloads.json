@@ -23,18 +23,6 @@
       "bytes": 42980
     },
     {
-      "app": "LATCHI IPTV",
-      "deb": "latchi-iptv-linux_0.2.0_amd64.deb",
-      "description": "واجهة GTK محسّنة وربط LTC v9 وتحديثات Ed25519/SHA-256 مستقلة، مع بقاء مجلد إعدادات التطبيق الأصلي. لا اشتراك مضمّن.",
-      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-iptv-linux-v0.2.0/latchi-iptv-linux_0.2.0_amd64.deb",
-      "sha256": "1819c8772a436694d9b95367d0000eb572d66c9f14a058acea4b667263d099fc",
-      "bytes": 563692,
-      "version": "0.2.0",
-      "update_feed": "https://raw.githubusercontent.com/latchidz/LATCHI-RELEASES/main/iptv_linux_update.json",
-      "source_public": false,
-      "target": "Ubuntu 24.04 / Mint 22.x amd64 Python 3.12"
-    },
-    {
       "app": "LATCHI TV DESKTOP",
       "deb": "latchi-tv-linux_0.2.0_amd64.deb",
       "description": "واجهة GTK محسّنة وربط LTC v9 وتحديثات Ed25519/SHA-256 مستقلة، مع بقاء مجلد إعدادات التطبيق الأصلي. لا اشتراك مضمّن.",
@@ -112,5 +100,14 @@
     }
   ],
   "bundle_note": "R2 bundle retains Mirror alpha1; the standalone LATCHI MIRROR entry is the newer alpha2 update.",
-  "selected_replacement_notice_ar": "تحديث TV وIPTV: استُبدلت نسختاهما القديمتان بإصدار Linux 0.2.0 المترجم. الهدف Ubuntu 24.04 / Mint 22.x amd64 مع Python 3.12. مصدر هذين التطبيقين ومواد الحماية محفوظة خصوصيًا؛ بقية التطبيقات لم تتغير."
+  "selected_replacement_notice_ar": "أُوقف توزيع LATCHI IPTV على Android وLinux بطلب المالك. تطبيق LATCHI TV باقٍ دون تغيير؛ بقية البرامج ومصادرها لم تتغير. لا تحذف بيانات التطبيقات من جهازك.",
+  "owner_withdrawn_distribution": {
+    "product": "LATCHI IPTV",
+    "platforms": [
+      "android",
+      "linux"
+    ],
+    "retained_LATCHI_TV_unchanged": true,
+    "historical_tests_are_not_a_new_test_run": true
+  }
 }
