@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "packageName": "com.latchi.iptv",
+  "versionCode": 2026120403,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-iptv-android-v1.6.0/LATCHI-IPTV-1.6.0.apk",
+  "sha256": "4fa0f256a34cbe00fbdb4325286c61c455143d8a2a8e13a74a482ad49e225827",
+  "notes": {
+    "ar": "واجهة أصلية محسّنة وربط خادم LTC v9، مع تحقق SHA-256 والحزمة والتوقيع الأصلي قبل فتح مثبت النظام. لا يلزم حذف التطبيق أو مسح بياناته. لا تتضمن الحزمة حساب مشاهدة أو اشتراكًا أو مفتاح إدارة."
+  },
+  "forceUpdate": false,
+  "build_service": "Codemagic",
+  "source_commit": "715cd81c39c932a123f9940325c43ea13ba20c09",
+  "release_channel": "release",
+  "physical_device_verified": false,
+  "update_available": true
+}

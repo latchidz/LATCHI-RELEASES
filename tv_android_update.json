@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "packageName": "com.latchi.tv",
+  "versionCode": 2026120403,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.6.0/LATCHI-TV-1.6.0.apk",
+  "sha256": "5c81d0270e687f50120f944afd457e09bc3bb65572cbc60299a50044f8df02c3",
+  "notes": {
+    "ar": "واجهة أصلية محسّنة وربط خادم LTC v9، مع تحقق SHA-256 والحزمة والتوقيع الأصلي قبل فتح مثبت النظام. لا يلزم حذف التطبيق أو مسح بياناته. لا تتضمن الحزمة حساب مشاهدة أو اشتراكًا أو مفتاح إدارة."
+  },
+  "forceUpdate": false,
+  "build_service": "Codemagic",
+  "source_commit": "715cd81c39c932a123f9940325c43ea13ba20c09",
+  "release_channel": "release",
+  "physical_device_verified": false,
+  "update_available": true
+}

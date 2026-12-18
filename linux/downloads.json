@@ -24,23 +24,27 @@
     },
     {
       "app": "LATCHI IPTV",
-      "deb": "latchi-iptv-linux_0.1.0-alpha1_amd64.deb",
-      "source": "LATCHI-IPTV-LINUX-v0.1.0-alpha1-source.tar.xz",
-      "description": "M3U/Xtream وحلقات ومفضلة ومشغل mpv؛ كود التفعيل حسب سكريبت التحقق. لا اشتراك مضمّن.",
-      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-iptv-linux_0.1.0-alpha1_amd64.deb",
-      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-IPTV-LINUX-v0.1.0-alpha1-source.tar.xz",
-      "sha256": "4e9d2db5c4893a1568022d7370d69127fa3af0f928a45a77efaea995705d5539",
-      "bytes": 42944
+      "deb": "latchi-iptv-linux_0.2.0_amd64.deb",
+      "description": "واجهة GTK محسّنة وربط LTC v9 وتحديثات Ed25519/SHA-256 مستقلة، مع بقاء مجلد إعدادات التطبيق الأصلي. لا اشتراك مضمّن.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-iptv-linux-v0.2.0/latchi-iptv-linux_0.2.0_amd64.deb",
+      "sha256": "1819c8772a436694d9b95367d0000eb572d66c9f14a058acea4b667263d099fc",
+      "bytes": 563692,
+      "version": "0.2.0",
+      "update_feed": "https://raw.githubusercontent.com/latchidz/LATCHI-RELEASES/main/iptv_linux_update.json",
+      "source_public": false,
+      "target": "Ubuntu 24.04 / Mint 22.x amd64 Python 3.12"
     },
     {
       "app": "LATCHI TV DESKTOP",
-      "deb": "latchi-tv-linux_0.1.0-alpha1_amd64.deb",
-      "source": "LATCHI-TV-LINUX-v0.1.0-alpha1-source.tar.xz",
-      "description": "تطبيق مستقل بملف إعدادات منفصل؛ ريموت تحكم أساسي اختياري LAN مع PIN، وليس إدارة حسابات الريموت الكاملة.",
-      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/latchi-tv-linux_0.1.0-alpha1_amd64.deb",
-      "source_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/linux-desktop-v0.1.0-alpha1/LATCHI-TV-LINUX-v0.1.0-alpha1-source.tar.xz",
-      "sha256": "45b8de6ed1661f6d85dc39b947571acbb09ea2e647d3c2ed970b3b969fb9160f",
-      "bytes": 42948
+      "deb": "latchi-tv-linux_0.2.0_amd64.deb",
+      "description": "واجهة GTK محسّنة وربط LTC v9 وتحديثات Ed25519/SHA-256 مستقلة، مع بقاء مجلد إعدادات التطبيق الأصلي. لا اشتراك مضمّن.",
+      "download_url": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-linux-v0.2.0/latchi-tv-linux_0.2.0_amd64.deb",
+      "sha256": "e28f5e17e005ecf2a0533be50ebaa0092ea67b081da86e5c7b0132bdd21f88e9",
+      "bytes": 563884,
+      "version": "0.2.0",
+      "update_feed": "https://raw.githubusercontent.com/latchidz/LATCHI-RELEASES/main/tv_linux_update.json",
+      "source_public": false,
+      "target": "Ubuntu 24.04 / Mint 22.x amd64 Python 3.12"
     },
     {
       "app": "LATCHI HUB PRO",
@@ -107,5 +111,6 @@
       "debian_version": "0.1.0~alpha2+doc1"
     }
   ],
-  "bundle_note": "R2 bundle retains Mirror alpha1; the standalone LATCHI MIRROR entry is the newer alpha2 update."
+  "bundle_note": "R2 bundle retains Mirror alpha1; the standalone LATCHI MIRROR entry is the newer alpha2 update.",
+  "selected_replacement_notice_ar": "تحديث TV وIPTV: استُبدلت نسختاهما القديمتان بإصدار Linux 0.2.0 المترجم. الهدف Ubuntu 24.04 / Mint 22.x amd64 مع Python 3.12. مصدر هذين التطبيقين ومواد الحماية محفوظة خصوصيًا؛ بقية التطبيقات لم تتغير."
 }

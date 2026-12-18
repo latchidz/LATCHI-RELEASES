@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "product": "latchi-tv-linux",
+  "packageName": "latchi-tv-linux",
+  "arch": "amd64",
+  "artifact_type": "deb",
+  "versionCode": 20000,
+  "versionName": "0.2.0",
+  "sha256": "e28f5e17e005ecf2a0533be50ebaa0092ea67b081da86e5c7b0132bdd21f88e9",
+  "downloadUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-linux-v0.2.0/latchi-tv-linux_0.2.0_amd64.deb",
+  "notes_ar": "واجهة GTK عربية محسّنة وربط LTC v9 وتحديثات Ed25519/SHA-256 خاصة بهذا المنتج. Ubuntu 24.04 / Linux Mint 22.x amd64 مع Python 3.12 فقط؛ مثبت النظام يطلب موافقتك. تبقى إعدادات XDG في مجلدها الأصلي.",
+  "target": "Ubuntu 24.04 / Linux Mint 22.x amd64 Python 3.12",
+  "build_service": "GitHub Actions",
+  "source_commit": "554b82d279358d90ca853be9f23440a22c2aab2e",
+  "release_channel": "release",
+  "physical_device_verified": false,
+  "signature_ed25519": "liMbf+WYJlFaAXuemC8DNqOrHAm2EJ7a6qv9aIqILfJ3WOzP77flh6cEaJTBxo3dc0yascI2u/REQ/vfHgAvBA=="
+}
