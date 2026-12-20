@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.latchi.tv",
-  "versionCode": 2026120405,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.6.2/LATCHI-TV-1.6.2.apk",
-  "sha256": "666809b2dc2d9ece3dd49b536bbe454a2c11cedcdcb43f13669916939a7718a3",
+  "versionCode": 2026122001,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.7.0/LATCHI-TV-1.7.0.apk",
+  "sha256": "8a512d8fc76737ffa853b1b688f2d772eec461a294908f6302f6745cff42efe1",
   "notes": {
-    "ar": "LATCHI TV 1.6.2 — استعادة المسارين الأصليين فعلياً: كود تفعيل مربوط بنشر Google Apps Script العامل + إدخال رابط M3U يدوي على الهاتف وAndroid TV، مع الحفاظ على قناة التحديث العامة."
+    "ar": "LATCHI TV 1.7.0 — إعادة تصميم احترافية للواجهات الداخلية للهاتف وAndroid TV مع الحفاظ على هوية الرئيسية، إصلاح قص أسماء الفئات والقنوات وزر الرجوع، وبطاقة حالة حساب تعرض الانتهاء والمدة المتبقية والأجهزة المتصلة والحد الأقصى عند توفرها من المصدر."
   },
   "forceUpdate": false,
   "build_service": "Codemagic",
-  "source_commit": "a7b94c48feb4fa895e4c873685df93f2b74b86fa",
+  "source_commit": "8931fde433ad91f3f9332891d556f09977a3e542",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true
