@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "packageName": "com.latchi.tv",
-  "versionCode": 2026122001,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.7.0/LATCHI-TV-1.7.0.apk",
-  "sha256": "8a512d8fc76737ffa853b1b688f2d772eec461a294908f6302f6745cff42efe1",
+  "versionCode": 2026122002,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.7.1/LATCHI-TV-1.7.1.apk",
+  "sha256": "b65f4419467fb89e68c424a4526a9397a92aab444acc98aaaa2bb902686610d3",
   "notes": {
-    "ar": "LATCHI TV 1.7.0 — إعادة تصميم احترافية للواجهات الداخلية للهاتف وAndroid TV مع الحفاظ على هوية الرئيسية، إصلاح قص أسماء الفئات والقنوات وزر الرجوع، وبطاقة حالة حساب تعرض الانتهاء والمدة المتبقية والأجهزة المتصلة والحد الأقصى عند توفرها من المصدر."
+    "ar": "LATCHI TV 1.7.1 — إصلاح التحديث من داخل التطبيق للنسختين، إلغاء حماية لقطة الشاشة نهائياً، فئات في قائمة جانبية، وضع أفقي متجاوب يشبه التلفاز، نص أصغر على الهاتف، أزرار أقل، تنقل أسرع، أيقونة جديدة باسم LATCHI TV، وبدون كتابة علوية — الفئات مباشرة."
   },
-  "forceUpdate": false,
+  "forceUpdate": true,
   "build_service": "Codemagic",
-  "source_commit": "8931fde433ad91f3f9332891d556f09977a3e542",
+  "source_commit": "3f5e751cfe4872878d44221d105dd289fa3927a0",
   "release_channel": "release",
   "physical_device_verified": false,
-  "update_available": true
+  "update_available": true,
+  "flavor": "public"
 }
