@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.latchi.admin",
-  "versionCode": 11,
-  "versionName": "4.0.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.0.0/LTC-Dashboard-4.0.0.apk",
-  "sha256": "bed940010243c8139bc115f38856083d2ac52a946b5244b0801e3aeb5ee7466e",
+  "versionCode": 12,
+  "versionName": "4.1.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.1.0/LTC-Dashboard-4.1.0.apk",
+  "sha256": "ed91f2208921f7025b9db1cb8e7531694fda85f3ec843839f99a80adce0d19d9",
+  "sizeBytes": 1595823,
   "notes": {
-    "ar": "لوحة تحكم Android مع مفتاح إدارة يدخله المالك وقت التشغيل، وتأكيد العمليات ومراجعة نتائجها وتحديثات GitHub المتحقق منها. لا توجد مفاتيح إدارة مضمّنة ولا تثبيت صامت."
+    "ar": "واجهة عمودية ملء الشاشة كحلي/ذهبي: مستخدمون بالاسم والكود وبحث، تعديل برابط M3U مع لصق وحذف صريح وعدد أجهزة وتجديد وحذف وإعادة تعيين وحظر جهاز، إضافة مستخدم في جوجل شيت، وتحديث داخلي بشريط تقدم. مفتاح الإدارة يدخله المالك وقت التشغيل."
   },
   "forceUpdate": false,
   "build_service": "Codemagic",
-  "source_commit": "8af40faad62867d51eda5840bbe48c024077638d",
+  "source_commit": "368c48bed57848dfeed1701bf4d6a8a0b3a953b5",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true
