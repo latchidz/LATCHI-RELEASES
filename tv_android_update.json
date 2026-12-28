@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.latchi.tv",
-  "versionCode": 2026122801,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.8.0/LATCHI-TV-1.8.0.apk",
-  "sha256": "8da7686f0e0da38503ce1a4f255b5edab21196342776c7c00e46631832241a49",
-  "apkSize": 32368436,
+  "versionCode": 2026122802,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v1.9.0/LATCHI-TV-1.9.0.apk",
+  "sha256": "c00b6daad64eecfcd018ee4c10988dde05f5cc9050e7ba8e993a413bccc6e6fb",
+  "apkSize": 32377942,
   "notes": {
-    "ar": "LATCHI TV 1.8.0 — هاتف أفقي ملء الشاشة بالبطاقات الذهبية الثمانية 2×4 وشريط علوي صغير، قوائم ثلاثية بمشغل مصغر وشارة دقة، إضافة موحدة كود/M3U/Xtream ببطاقة حساب زجاجية، جدول مباريات اليوم بتوقيت الجزائر يفتح القناة من سيرفرك، تحديث داخلي احترافي بشريط تقدم وحجم. التلفاز كما هو مع شريط علوي موحد."
+    "ar": "LATCHI TV 1.9.0 — إعادة تصميم الواجهة من الصفر: ملء شاشة غامر حقيقي في كل الشاشات (لا شريط إشعارات ولا شريط هوم ولا أشرطة جانبية)، بطاقات ذهبية ثمانية 2×4، نصوص عربية كبيرة مقروءة، تفاصيل مسلسل بحلقات مرقمة ظاهرة بالمدة وحالة المشاهدة ووصف/سنة من السيرفر وزر متابعة، شارة دقة عائمة في المشغل، تقدم متابعة في تفاصيل الفيلم. المحرك كما هو: كود تفعيل وM3U/Xtream/Stalker وMedia3 وحساباتك ومفضلتك محفوظة."
   },
   "forceUpdate": true,
   "build_service": "Codemagic",
-  "source_commit": "04e3ca27a235a6263040ea346a4d4bb2a850f292",
+  "source_commit": "9d2bfd7b62e73b1b240fbb2bb48d950780e6cab4",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true,
