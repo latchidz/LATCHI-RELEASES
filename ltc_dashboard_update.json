@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "packageName": "com.latchi.admin",
-  "versionCode": 12,
-  "versionName": "4.1.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.1.0/LTC-Dashboard-4.1.0.apk",
-  "sha256": "ed91f2208921f7025b9db1cb8e7531694fda85f3ec843839f99a80adce0d19d9",
-  "sizeBytes": 1595823,
+  "versionCode": 13,
+  "versionName": "4.1.1",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.1.1/LTC-Dashboard-4.1.1.apk",
+  "sha256": "175694c5d4dfc2e4a7e7a1af32d02b2f659ab783b1e6e2fdcb92dfa4130ad88e",
+  "sizeBytes": 1593828,
   "notes": {
-    "ar": "واجهة عمودية ملء الشاشة كحلي/ذهبي: مستخدمون بالاسم والكود وبحث، تعديل برابط M3U مع لصق وحذف صريح وعدد أجهزة وتجديد وحذف وإعادة تعيين وحظر جهاز، إضافة مستخدم في جوجل شيت، وتحديث داخلي بشريط تقدم. مفتاح الإدارة يدخله المالك وقت التشغيل."
+    "ar": "دخول مباشر على لوحة التحكم دون أي مفتاح يُطلب منك، كما النسخة القديمة. نفس واجهة 4.1.0 العمودية ملء الشاشة: حالة السكريبت وجوجل شيت وإحصائيات، مستخدمون بالاسم والكود، إضافة مستخدم في جوجل شيت بعدد أجهزة، تعديل برابط M3U مع لصق وحذف الرابط وتجديد وتجميد وحذف، وتحديث داخلي بشريط تقدم."
   },
   "forceUpdate": false,
   "build_service": "Codemagic",
-  "source_commit": "368c48bed57848dfeed1701bf4d6a8a0b3a953b5",
+  "source_commit": "2511a549efca191820247e53ef5148b461381ac1",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true
