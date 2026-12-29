@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.latchi.tv",
-  "versionCode": 2026122902,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.1/LATCHI-TV-2.0.1.apk",
-  "sha256": "85a663653b0c7815a57fa1a0b6e6d2af3543b046928a3da1b25392f26dbf87bc",
-  "apkSize": 35637248,
+  "versionCode": 2026122903,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.2/LATCHI-TV-2.0.2.apk",
+  "sha256": "fbe2da23ab0af366831395df1a71ebadf63ad10c6e39ada3bd61fbc8d586c892",
+  "apkSize": 36234494,
   "notes": {
-    "ar": "LATCHI TV 2.0.1 — نسخة واحدة عالمية للهاتف والتلفاز، خلفية ألوان ثابتة، رئيسية صفحة واحدة، أقسام أفقية بمشغل صغير، مفضلة حسب القسم."
+    "ar": "LATCHI TV 2.0.2 — أيقونات موافق عليها كما هي، رئيسية نظيفة، مسلسلات بالمواسم والحلقات، لصق وحذف وتسمية تلقائية."
   },
   "forceUpdate": true,
   "build_service": "Codemagic",
