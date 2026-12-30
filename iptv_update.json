@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "packageName": "com.latchi.iptv",
-  "versionCode": 2026122901,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.0/LATCHI-IPTV-2.0.0.apk",
-  "sha256": "e33b0d24e9a03098fe8fea77cdfa1896f15036b20e0a6fec6a2f45bfc685d617",
-  "apkSize": 35395908,
+  "versionCode": 2026123001,
+  "versionName": "2.0.3",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.3/LATCHI-IPTV-2.0.3.apk",
+  "sha256": "70290d2d4b13ae084ddb1d985682f4542f32bbe1ea9f8d071a9140b185624bdf",
+  "apkSize": 33693435,
   "notes": {
-    "ar": "LATCHI TV 2.0.0 — هاتف عمودي زجاجي كحلي وذهبي، تلفاز ومشغل أفقي، لغة عربي/إنجليزي، فئات تنسحب والمحتوى بجانبها، بطاقة تحقق اشتراك زجاجية، روابط M3U مسماة خمسة في كل صفحة، رئيسية باسم المستخدم وتاريخ النهاية وبطاقة الأذكار. المحرك والمشغل كما هي."
+    "ar": "LATCHI TV 2.0.3 — أيقونات معتمدة، تفعيل بتبويبين، خلفيات ثابتة، إصلاح أخطاء."
   },
   "forceUpdate": true,
   "build_service": "Codemagic",
