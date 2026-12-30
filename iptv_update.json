@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "versionCode": 2026123002,
-  "versionName": "2.0.4",
+  "packageName": "com.latchi.iptv",
+  "versionCode": 2026123003,
+  "versionName": "2.0.5",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.5/LATCHI-IPTV-2.0.5.apk",
+  "sha256": "957f60055971c54f8249dc38393bd92ce97d977e0294be73fa49d3f8d2edef4c",
+  "apkSize": 33020082,
   "notes": {
-    "ar": "LATCHI TV 2.0.4 — بطاقات حقيقية عربي/إنجليزي، شريطان ملونان احترافيان."
+    "ar": "LATCHI TV 2.0.5 — واجهة البث المباشر بالتصميم 1 المعتمد: شريط علوي زجاجي (رجوع صغير + LATCHI TV + شاهد تابع استمتع، اسم الفئة النظيف في كبسولة وسط، بحث/إعدادات/وقت)، ثلاث أعمدة (فئات يسار مع بحث عن قناة وبطاقة بث مباشر، قنوات وسط بعددها وشارة LIVE خضراء وقلب مفضلة، مشغل مصغر يمين مع LIVE واسم القناة وشارة الجودة والآن/التالي وزرا المفضلة وملء الشاشة). بلا زر رجوع في الأسفل، بلا شريط أصفر، خط صغير واضح. نفس الواجهة الأفقية للأفلام (خلفية بنفسجية/سوداء/زرقاء) والمسلسلات (لون أخضر مزرق مختلف) مع معاينة في العمود الأيمن وزر فتح. تفاصيل المسلسل أفقية بالتصميم 2 (مواسم وحلقات مرقمة وكتابات صغيرة) والفيلم نفسها بزر شاهد الآن بدل المواسم والحلقات. الحسابات بتصميم 1 وإضافة رابط M3U بتصميم 1 (الصق/التحقق/الحفظ). المحرك والمشغل وجلب القنوات كما هي بلا تبديل."
   },
   "forceUpdate": true,
   "build_service": "Codemagic",
+  "source_commit": "8cc1ec5f53f37a1fee031baa8ba14691d3e7c705",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true,
-  "packageName": "com.latchi.iptv",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.4/LATCHI-IPTV-2.0.4.apk",
-  "sha256": "6debe22dc2d1afe862f55e6debdb81b8f6bca640a3113b01c7b76a6a53dcb578",
-  "apkSize": 32999286,
   "flavor": "standard"
 }
