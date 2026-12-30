@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "packageName": "com.latchi.admin",
-  "versionCode": 14,
-  "versionName": "4.2.0",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.2.0/LTC-Dashboard-4.2.0.apk",
-  "sha256": "c98319a1f829df7cfb47f1efd86b29c97f985c23b900cb113f75224c82121381",
-  "sizeBytes": 7863035,
+  "versionCode": 4202,
+  "versionName": "4.2.2",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/ltc-dashboard-android-v4.2.2/LTC-Dashboard-4.2.2.apk",
+  "sha256": "f2c511a605369fda43b959cd5a84a9ba0053a6591f41ba925894fd31e30ebde9",
+  "sizeBytes": 4691016,
   "notes": {
-    "ar": "LTC Dashboard 4.2.0 — ديزاين زجاجي ملون كامل، أيقونات احترافية، دخول مباشر بلا مفتاح، بلا حماية لقطة شاشة، تحديث تلقائي يظهر وحده، أيقونة المفتاح والمكعب."
+    "ar": "LTC Dashboard 4.2.2 — واجهة نظيفة، حالة اتصال السكريبت، مفتاح إدارة قابل للضبط."
   },
   "forceUpdate": false,
   "build_service": "Codemagic",
-  "source_commit": "2511a549efca191820247e53ef5148b461381ac1",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true
