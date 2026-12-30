@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "packageName": "com.latchi.tv",
-  "versionCode": 2026123001,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.3/LATCHI-TV-2.0.3.apk",
-  "sha256": "f499fe40c323fc3c6e580a45c24ee6c98b44d609d16d60c9f1be8687f5eda15a",
-  "apkSize": 33717910,
+  "versionCode": 2026123002,
+  "versionName": "2.0.4",
   "notes": {
-    "ar": "LATCHI TV 2.0.3 — أيقونات معتمدة، تفعيل بتبويبين، خلفيات ثابتة، إصلاح أخطاء."
+    "ar": "LATCHI TV 2.0.4 — بطاقات حقيقية عربي/إنجليزي، شريطان ملونان احترافيان."
   },
   "forceUpdate": true,
   "build_service": "Codemagic",
   "release_channel": "release",
   "physical_device_verified": false,
   "update_available": true,
+  "packageName": "com.latchi.tv",
+  "apkUrl": "https://github.com/latchidz/LATCHI-RELEASES/releases/download/latchi-tv-android-v2.0.4/LATCHI-TV-2.0.4.apk",
+  "sha256": "32d88921a3789f592d177a47555ab2c9df30204f21e611c0c04c9995c6f7f5c9",
+  "apkSize": 33023774,
   "flavor": "public"
 }
